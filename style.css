@@ -1,0 +1,55 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #121212;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+.btn-group {
+    display: flex;
+    gap: 20px;
+}
+
+button {
+    padding: 14px 28px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#yes-btn {
+    background-color: #00ffcc;
+    color: #121212;
+}
+
+#no-btn {
+    background-color: #ff4d4d;
+    color: #ffffff;
+    transition: top 0.15s ease, left 0.15s ease;
+}
+.btn-group {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    width: 280px;
+}
